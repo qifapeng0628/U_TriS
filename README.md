@@ -8,8 +8,7 @@ This repository provides the **U_TriS** trainer and network files. You do **not*
 
 ## 1. Download nnU-Net and place files
 
-1) Download nnU-Net (link):  
-- https://github.com/MIC-DKFZ/nnUNet
+1) Download nnU-Net
 
 2) Move the files to the following locations:
 
@@ -76,10 +75,3 @@ nnUNetv2_predict -i INPUT_FOLDER -o OUTPUT_FOLDER -d DATASET_ID -c 2d/3d_fullres
 ```
 
 ---
-
-## Acknowledgements
-
-We thank the following repositories:
-
-- nnU-Net: https://github.com/MIC-DKFZ/nnUNet  
-- U-Mamba: https://github.com/bowang-lab/U-Mamba
