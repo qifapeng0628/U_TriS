@@ -1,8 +1,8 @@
-# U_TriS
-U_TriS code
+# U_FSS
+U_FSS code
 
 
-This repository provides the **U_TriS** trainer and network files. You do **not** need to modify the network logic; just place the files into the correct nnU-Net directories.
+This repository provides the **U_FSS** trainer and network files. You do **not** need to modify the network logic; just place the files into the correct nnU-Net directories.
 
 ---
 
